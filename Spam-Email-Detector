@@ -1,0 +1,15 @@
+email = input("Enter email text: ").lower()
+
+spam_words = ["win", "prize", "lottery", "free", "money", "offer"]
+
+is_spam = False
+
+for word in spam_words:
+    if word in email:
+        is_spam = True
+        break
+
+if is_spam:
+    print("Spam Email Detected")
+else:
+    print("Not a Spam Email")
